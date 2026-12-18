@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "kz.it_wor.muha.twa",
+        "sha256_cert_fingerprints": ["FC:77:E4:BB:E4:99:F3:0D:AF:DA:0A:70:B7:E0:DD:29:68:E3:0F:D1:04:44:82:FE:D7:52:58:F0:94:4E:AE:72"]
+      }
+    }]
